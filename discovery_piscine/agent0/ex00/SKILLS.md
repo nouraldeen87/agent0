@@ -1,4 +1,4 @@
-# Journalist Persona
+# Journalist Personal
 
 **Name:** Alex Morgan
 
