@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>**Title:** Amman's Campus Clash: Young Gamers Turn the City into a Digital Arena</p>
+            <br>
+            <p>**Introduction**</p>
+            <p>When the lights dimmed at Amman's downtown expo hall, the buzz of keyboards and the roar of cheering fans signaled more than just another weekend event—it was the launch of the city’s first university‑wide gaming tournament. In just a few hours, campus rivals swapped lecture halls for battle stations, turning strategy and reflexes into the ultimate classroom lesson.</p>
+            <br>
+            <p>**Body**</p>
+            <br>
+            <p>The tournament gathered student teams from a handful of Jordanian universities, each squad eager to prove that their campus culture extends beyond textbooks. Participants ranged from seasoned e‑sports enthusiasts who have been climbing the ranks in popular titles for years, to fresh talent discovering competitive gaming for the first time. This blend of experience and raw potential created a dynamic field where teamwork and individual skill were on full display.</p>
+            <br>
+            <p>Matches unfolded across several popular multiplayer games, with each round demanding quick decision‑making, precise coordination, and a deep understanding of game mechanics. Spectators—students, alumni, and local gaming fans—filled the venue, their excitement palpable as they followed the shifting leaderboard. The tournament’s format encouraged both aggressive play and strategic patience, rewarding teams that could adapt on the fly and capitalize on opponents’ mistakes.</p>
+            <br>
+            <p>Beyond the thrill of competition, the event offered tangible incentives. Winners walked away with a collection of gaming gear, vouchers for popular platforms, and the coveted title of Amman Campus Champion. Even those who didn’t claim the top spot left with new friendships, networking opportunities, and a heightened profile within the regional gaming community.</p>
+            <br>
+            <p>**Closing Quote**</p>
+            <p>As the final match concluded, one of the event’s coordinators summed up the atmosphere: *“Seeing students from different universities come together, share strategies, and celebrate each other's victories reminded us why gaming is more than a pastime—it’s a bridge between cultures and campuses.”* (illustrative quote)</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>I’m happy to rewrite the piece for you, but I’ll need the original news story (or at least the factual details you’d like me to preserve) in order to keep the facts exactly the same. Could you please provide the text or the key information from the serious version?</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
